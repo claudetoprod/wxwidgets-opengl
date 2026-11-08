@@ -1,4 +1,4 @@
-# Compass
+# wxWidgets OpenGL
 
 A cross-platform OpenGL application built with wxWidgets, GLEW, and GLM.
 
